@@ -19,6 +19,7 @@ Backend Engineer | DevOps
 ## Open Source Contributions
 
 <!-- contributions:start -->
+- [open-policy-agent/opa#9689](https://github.com/open-policy-agent/opa/pull/9689) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/opa/9689?label=) — server: apply decoding limits to the diagnostic listener
 - [open-policy-agent/opa#9650](https://github.com/open-policy-agent/opa/pull/9650) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/opa/9650?label=) — ast: Error message generated local no longer appears
 - [open-policy-agent/java-opa-sdk#216](https://github.com/open-policy-agent/java-opa-sdk/pull/216) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/java-opa-sdk/216?label=) — fix(metrics): implement SimpleMetrics counter and histogram
 - [docker/cli#7213](https://github.com/docker/cli/pull/7213) ![state](https://img.shields.io/github/pulls/detail/state/docker/cli/7213?label=) — cli/command/registry: fix "docker logout docker.io" leaving credentials behind
