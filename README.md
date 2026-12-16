@@ -19,6 +19,7 @@ Backend Engineer | DevOps
 ## Open Source Contributions
 
 <!-- contributions:start -->
+- [open-policy-agent/java-opa-sdk#355](https://github.com/open-policy-agent/java-opa-sdk/pull/355) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/java-opa-sdk/355?label=) — fix(metrics)!: accumulate timer intervals and make timers thread-safe
 - [open-policy-agent/opa#9718](https://github.com/open-policy-agent/opa/pull/9718) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/opa/9718?label=) — ast: don't leak Go types in error messages
 - [open-policy-agent/opa#9689](https://github.com/open-policy-agent/opa/pull/9689) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/opa/9689?label=) — server: apply decoding limits to the diagnostic listener
 - [open-policy-agent/opa#9650](https://github.com/open-policy-agent/opa/pull/9650) ![state](https://img.shields.io/github/pulls/detail/state/open-policy-agent/opa/9650?label=) — ast: Error message generated local no longer appears
