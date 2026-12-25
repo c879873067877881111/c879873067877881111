@@ -1,0 +1,25 @@
+{
+  "tagline": "Backend Engineer | DevOps",
+  "photos": [
+    { "src": "IMG_6488.webp", "width": 1179, "height": 984 },
+    { "src": "IMG_6487.webp", "width": 1179, "height": 659 }
+  ],
+  "projects": [
+    {
+      "name": "Bark Bijou Backend",
+      "repo": "c879873067877881111/Bark-Bijou-Backend",
+      "description": "E-commerce backend API with JWT member auth, product, cart, and order management"
+    },
+    {
+      "name": "iot-data-platform",
+      "repo": "c879873067877881111/iot-data-platform",
+      "description": "Industrial IoT process energy monitoring platform integrating sensor data pipelines, Airflow ETL, and SPC statistical process control"
+    }
+  ],
+  "stack": {
+    "Languages": ["Java", "Go", "TypeScript", "Python"],
+    "Frameworks": ["Spring Boot", "Gin"],
+    "Databases": ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
+    "Tools": ["Docker", "Git", "GitHub Actions", "GitLab", "Apache Airflow", "MQTT", "Prometheus", "Grafana"]
+  }
+}

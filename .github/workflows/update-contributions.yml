@@ -20,7 +20,7 @@ jobs:
       - name: Regenerate contributions section
         env:
           GH_TOKEN: ${{ github.token }}
-        run: ./scripts/update-contributions.sh "${{ github.repository_owner }}"
+        run: ./scripts/build-readme.py "${{ github.repository_owner }}"
 
       - name: Commit when the list changed
         run: |
@@ -30,7 +30,8 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "chore: refresh open source contributions" -- README.md
+          git add -A README.md dist
+          git commit -qm "chore: refresh open source contributions"
           git push
 
       # GitHub disables scheduled workflows after 60 days without a commit, and
